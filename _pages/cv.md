@@ -6,8 +6,7 @@ author_profile: true
 ---
 
 <p>
-  <a class="btn" href="{{ '/files/cv.pdf' | relative_url }}" download="Julien-Peignon-CV.pdf"><i class="fas fa-download" aria-hidden="true"></i> Download CV (PDF)</a>
-  <a class="btn btn--inverse" href="{{ '/files/cv.pdf' | relative_url }}">View PDF</a>
+  <a class="cv-button" href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">View CV</a>
 </p>
 
 Education
